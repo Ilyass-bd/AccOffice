@@ -1,0 +1,57 @@
+{
+  "name": "AccOffice",
+  "tagline": { "fr": "Cabinet comptable", "en": "Accounting office", "ar": "مكتب محاسبة" },
+  "description": { "fr": "Comptabilité, déclarations, paie et création d’entreprise. Vos échéances du mois et une estimation du prix.", "en": "Bookkeeping, tax returns, payroll and company creation. Your dates this month and a price estimate.", "ar": "المحاسبة والتصاريح والأجور وتأسيس المقاولات. مواعيدكم هذا الشهر وتقدير للثمن." },
+  "siteUrl": "",
+  "logo": "logo.svg",
+  "whatsappNumber": "",
+  "phone": "+212 5 22 00 00 00",
+  "address": { "fr": "24 boulevard Exemple, Casablanca", "en": "24 Example Boulevard, Casablanca", "ar": "24 شارع المثال، الدار البيضاء" },
+  "mapsQuery": "24 boulevard Exemple, Casablanca",
+  "hours": { "week": ["09:00", "18:00"], "saturday": ["09:00", "12:30"] },
+  "colors": { "bg": "#f6f7fb", "ink": "#1c1442", "muted": "#564f78", "card": "#ffffff", "brand": "#4b2bae", "brandInk": "#ffffff", "line": "#d9d6ea", "pink": "#ffc4d6", "yellow": "#ffe680", "blue": "#bfd7ff", "mint": "#bdeeda", "no": "#b3261e" },
+  "darkColors": { "bg": "#141029", "ink": "#efedff", "muted": "#b3acd6", "card": "#221c46", "brand": "#b7a4ff", "brandInk": "#161230", "line": "#3b3468", "pink": "#ff9fbd", "yellow": "#ffd95c", "blue": "#8fb8ff", "mint": "#7fdcb6", "no": "#ff9a90" },
+  "deadlines": [
+    { "id": "cnss", "day": 10, "name": { "fr": "CNSS", "en": "Social security (CNSS)", "ar": "الضمان الاجتماعي (CNSS)" }, "info": { "fr": "Salaires du mois précédent", "en": "Previous month’s salaries", "ar": "أجور الشهر السابق" } },
+    { "id": "tva", "day": "end", "name": { "fr": "TVA", "en": "VAT", "ar": "الضريبة على القيمة المضافة" }, "info": { "fr": "Télédéclaration du mois précédent", "en": "Online return for the previous month", "ar": "التصريح الإلكتروني عن الشهر السابق" } },
+    { "id": "ir", "day": "end", "name": { "fr": "IR sur salaires", "en": "Income tax on salaries", "ar": "الضريبة على الأجور" }, "info": { "fr": "Retenue du mois précédent", "en": "Tax withheld the previous month", "ar": "الاقتطاع عن الشهر السابق" } },
+    { "id": "acompte", "day": "end", "months": [3, 6, 9, 12], "name": { "fr": "Acompte d’IS", "en": "Corporate tax instalment", "ar": "تسبيق الضريبة على الشركات" }, "info": { "fr": "Un des quatre acomptes", "en": "One of four instalments", "ar": "أحد التسبيقات الأربعة" } },
+    { "id": "bilan", "day": "end", "months": [3], "name": { "fr": "Bilan et IS", "en": "Accounts and corporate tax", "ar": "الحصيلة والضريبة على الشركات" }, "info": { "fr": "Résultat de l’année passée", "en": "Last year’s result", "ar": "نتيجة السنة الماضية" } }
+  ],
+  "pricing": {
+    "activity": [
+      { "id": "auto", "price": 300, "label": { "fr": "Auto-entrepreneur", "en": "Self-employed", "ar": "مقاول ذاتي" } },
+      { "id": "sarl", "price": 900, "label": { "fr": "SARL", "en": "Company (SARL)", "ar": "شركة SARL" } },
+      { "id": "shop", "price": 700, "label": { "fr": "Commerce", "en": "Shop", "ar": "تجارة" } }
+    ],
+    "invoices": [
+      { "id": "few", "price": 0, "label": { "fr": "Moins de 30", "en": "Under 30", "ar": "أقل من 30" } },
+      { "id": "some", "price": 400, "label": { "fr": "30 à 100", "en": "30 to 100", "ar": "من 30 إلى 100" } },
+      { "id": "many", "price": 1000, "label": { "fr": "Plus de 100", "en": "Over 100", "ar": "أكثر من 100" } }
+    ],
+    "staff": [
+      { "id": "none", "price": 0, "label": { "fr": "Aucun", "en": "None", "ar": "لا أحد" } },
+      { "id": "small", "price": 300, "label": { "fr": "1 à 5", "en": "1 to 5", "ar": "من 1 إلى 5" } },
+      { "id": "big", "price": 800, "label": { "fr": "6 et plus", "en": "6 or more", "ar": "6 أو أكثر" } }
+    ]
+  },
+  "services": [
+    { "id": "create", "tint": "pink", "price": 2500, "name": { "fr": "Créer mon entreprise", "en": "Start my company", "ar": "تأسيس مقاولتي" }, "info": { "fr": "Choix du statut et suivi des démarches jusqu’à l’immatriculation.", "en": "We choose the legal form with you and follow the steps until registration.", "ar": "نختار معكم الشكل القانوني ونتابع الإجراءات إلى غاية التسجيل." }, "bring": { "fr": ["Carte nationale", "Bail ou domiciliation", "Nom souhaité"], "en": ["ID card", "Lease or registered address", "Preferred name"], "ar": ["البطاقة الوطنية", "عقد الكراء أو التوطين", "الاسم المقترح"] } },
+    { "id": "books", "tint": "blue", "price": 900, "name": { "fr": "Tenir mes comptes", "en": "Keep my books", "ar": "مسك حساباتي" }, "info": { "fr": "Vos factures saisies chaque mois et un bilan prêt à temps.", "en": "Invoices recorded every month and annual accounts ready on time.", "ar": "تسجيل فواتيركم كل شهر وحصيلة جاهزة في وقتها." }, "bring": { "fr": ["Factures d’achat et de vente", "Relevés bancaires", "Notes de caisse"], "en": ["Purchase and sales invoices", "Bank statements", "Cash receipts"], "ar": ["فواتير الشراء والبيع", "كشوفات البنك", "وصولات الصندوق"] } },
+    { "id": "tax", "tint": "yellow", "price": 500, "name": { "fr": "Déclarer mes impôts", "en": "File my taxes", "ar": "التصريح بضرائبي" }, "info": { "fr": "TVA, IS et IR préparés et déposés avant la date limite.", "en": "VAT, corporate and income tax prepared and filed before the deadline.", "ar": "إعداد وإيداع الضرائب قبل الأجل." }, "bring": { "fr": ["Identifiant fiscal", "Factures du mois", "Dernières déclarations"], "en": ["Tax ID", "This month’s invoices", "Latest returns"], "ar": ["التعريف الضريبي", "فواتير الشهر", "آخر التصاريح"] } },
+    { "id": "payroll", "tint": "mint", "price": 300, "name": { "fr": "Payer mes salariés", "en": "Pay my staff", "ar": "أداء أجور المستخدمين" }, "info": { "fr": "Bulletins de paie et déclarations CNSS.", "en": "Payslips and social security returns.", "ar": "ورقات الأداء وتصاريح CNSS." }, "bring": { "fr": ["Contrats de travail", "Jours travaillés", "Numéros CNSS"], "en": ["Work contracts", "Days worked", "CNSS numbers"], "ar": ["عقود الشغل", "أيام العمل", "أرقام CNSS"] } }
+  ],
+  "team": {
+    "since": 2015,
+    "members": [
+      { "name": "Salma Idrissi", "tint": "pink", "role": { "fr": "Expert-comptable, responsable du cabinet", "en": "Chartered accountant, head of the office", "ar": "خبيرة محاسبة ومسؤولة المكتب" } },
+      { "name": "Yassine Amrani", "tint": "blue", "role": { "fr": "Déclarations et impôts", "en": "Tax returns", "ar": "التصاريح والضرائب" } },
+      { "name": "Imane Tazi", "tint": "mint", "role": { "fr": "Paie et CNSS", "en": "Payroll and social security", "ar": "الأجور وCNSS" } }
+    ]
+  },
+  "reviews": [
+    { "name": "Karim", "text": { "fr": "Je sais enfin quoi payer et quand. Plus de surprise en fin de mois.", "en": "I finally know what to pay and when. No more end-of-month surprises.", "ar": "أصبحت أعرف ماذا أؤدي ومتى. لا مفاجآت في آخر الشهر." } },
+    { "name": "Nadia", "text": { "fr": "Ils m’ont accompagnée pour créer ma société, étape par étape.", "en": "They walked me through setting up my company, step by step.", "ar": "رافقوني في تأسيس شركتي خطوة بخطوة." } },
+    { "name": "Hassan", "text": { "fr": "J’envoie mes factures sur WhatsApp et le reste est fait.", "en": "I send my invoices on WhatsApp and the rest gets done.", "ar": "أرسل فواتيري عبر واتساب والباقي يتكلفون به." } }
+  ]
+}
