@@ -65,7 +65,9 @@ npm test
 
 ## Put it online for free
 
-Cloudflare Pages: connect the repository, build command `npm run build`, output directory `dist`.
+Live demo: https://accoffice.ilyass-bd.workers.dev
+
+Cloudflare Workers (free plan), after `npm run build`: `npx wrangler deploy`. The settings are in `wrangler.jsonc`; change `name` for a new client, and set `siteUrl` to the new address.
 
 ## Credits
 

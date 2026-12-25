@@ -2,7 +2,7 @@
   "name": "AccOffice",
   "tagline": { "fr": "Cabinet comptable", "en": "Accounting office", "ar": "مكتب محاسبة" },
   "description": { "fr": "Comptabilité, déclarations, paie et création d’entreprise. Vos échéances du mois et une estimation du prix.", "en": "Bookkeeping, tax returns, payroll and company creation. Your dates this month and a price estimate.", "ar": "المحاسبة والتصاريح والأجور وتأسيس المقاولات. مواعيدكم هذا الشهر وتقدير للثمن." },
-  "siteUrl": "",
+  "siteUrl": "https://accoffice.ilyass-bd.workers.dev",
   "logo": "logo.svg",
   "whatsappNumber": "",
   "phone": "+212 5 22 00 00 00",
