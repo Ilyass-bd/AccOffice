@@ -6,6 +6,7 @@ import { applyTheme, startsDark } from './theme.js'
 import Calendar from './Calendar.jsx'
 import Estimate from './Estimate.jsx'
 import Contact from './Contact.jsx'
+import MadeBy from './MadeBy.jsx'
 
 const languages = { fr: 'Français', en: 'English', ar: 'العربية' }
 
@@ -155,7 +156,7 @@ export default function App() {
         </section>
       </main>
 
-      <footer>{config.name}</footer>
+      <footer>{config.name}<MadeBy lang={lang} /></footer>
 
       <a className={contactInView ? 'float away' : 'float'} href={whatsappUrl(config.whatsappNumber, t.chatText.replace('{s}', config.name))} target="_blank" rel="noreferrer">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 21l2.100-5.400A8.500 8.500 0 1 1 21 11.500z" /></svg>
