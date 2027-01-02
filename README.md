@@ -43,6 +43,17 @@ Edit `site.config.json`.
 
 **Deadlines must be checked by the accountant.** The ones included are the usual dates for a Moroccan company whose year ends on 31 December, filing online. They were compared with accounting-firm calendars, not with an official source (the tax administration's calendar page was unavailable in December 2026). The site does not move dates that fall on a weekend or holiday.
 
+## Search, side menu and AI advice
+
+- **Search bar:** services, tax dates, the price calculator and the frequent questions. Accents, capitals and Arabic spelling variants do not matter, and results appear while typing. What can be found is built in `src/entries.js`.
+- **Side menu:** the sections of the site, one tap away.
+- **AI advice chat:** it points a visitor to the right service, date or the price calculator. It gives no tax advice: the accountant answers at the first meeting. It can only suggest what is in `site.config.json`: anything else the AI might invent is removed by the server. What it knows and its rules are in `worker/advice.js`, its texts in `src/helper-texts.js`.
+- The site now has a small server (`worker/`), used only by the chat. Everything else still works without it.
+
+The chat runs on Cloudflare Workers AI and needs no key. Cloudflare's free plan includes a daily allowance **shared by all the sites of the same account**; once it is used up, the chat says it is unavailable and offers WhatsApp, and the rest of the site keeps working. On a paid plan, use above the allowance is billed. One client can ask at most 8 questions a minute and the whole site 40 (`wrangler.jsonc`).
+
+**Privacy:** what a client writes in the chat is sent to Cloudflare to get the answer. The site does not save or log it, and the chat asks clients not to write personal details.
+
 ## Run it
 
 You need Node 22 or newer.

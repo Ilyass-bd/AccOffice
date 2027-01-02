@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import config from '../site.config.json'
 import { duesFor, moroccoToday, nextMonths, whatsappUrl } from './rules.js'
 
@@ -10,17 +9,17 @@ const monthName = ({ year, month }, lang, options) =>
 const when = (daysLeft, lang, t) => (daysLeft < 0 ? t.passed : new Intl.RelativeTimeFormat(locales[lang], { numeric: 'auto' }).format(daysLeft, 'day'))
 
 /** The signature of the site: a month strip, a carbon-copy sheet of dates and a rubber stamp. */
-export default function Calendar({ lang, t }) {
+export default function Calendar({ lang, t, chosen, setIndex }) {
   const today = moroccoToday()
   const months = nextMonths(today)
   // Open on the first month that still has something ahead.
-  const [index, setIndex] = useState(() => (duesFor(config.deadlines, months[0], today).some((d) => d.daysLeft >= 0) ? 0 : 1))
+  const index = chosen ?? (duesFor(config.deadlines, months[0], today).some((d) => d.daysLeft >= 0) ? 0 : 1)
   const month = months[index]
   const dues = duesFor(config.deadlines, month, today)
   const ahead = dues.filter((d) => d.daysLeft >= 0).length
 
   return (
-    <section className="hero">
+    <section className="hero" id="dates" tabIndex={-1}>
       <h1>{t.title}</h1>
       <p className="lead">{t.lead}</p>
       <a className="to-price" href="#price-title">{t.toPrice}</a>
@@ -37,7 +36,7 @@ export default function Calendar({ lang, t }) {
           <h2>{monthName(month, lang, { month: 'long', year: 'numeric' })}</h2>
           <ul>
             {dues.map((d) => (
-              <li key={d.id} className={d.daysLeft < 0 ? 'past' : undefined}>
+              <li key={d.id} id={`date-${d.id}`} tabIndex={-1} className={d.daysLeft < 0 ? 'past' : undefined}>
                 <b>{d.day}</b>
                 <div><strong>{d.name[lang]}</strong><small>{d.info[lang]}</small></div>
                 <span className={d.daysLeft >= 0 && d.daysLeft <= 7 ? 'soon' : 'later'}>{when(d.daysLeft, lang, t)}</span>

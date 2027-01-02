@@ -157,3 +157,18 @@ main:focus { outline: none; }
   .stamp { animation: none; }
   .float { transition: none; }
 }
+
+/* Search bar, side menu and advice chat: their colours and place on this site. */
+:root { --h-bg: var(--bg); --h-card: var(--card); --h-ink: var(--ink); --h-muted: var(--muted); --h-soft: var(--line); --h-button: var(--ink); --h-button-ink: var(--bg); --h-radius: 14px; }
+.menu-group h2, .helper h2 { font-size: 1.15rem; margin: 0 0 .3rem; }
+[tabindex='-1']:focus { outline: none; }
+:is(.services > li, .sheet li, .faq details):focus { outline: 3px solid var(--brand); outline-offset: 3px; }
+/* The sections use the whole width, so the menu slides in on every screen. */
+header .menu-button { display: grid; margin-inline: -10px -14px; }
+.helper-body > header { width: 100%; }
+@media (min-width: 64rem) {
+  header .finder { order: -1; flex: 1 1 260px; max-width: 360px; }
+  header .brand { order: -2; }
+  header .menu-button { order: -3; }
+  .helper-button.raised { bottom: 84px; }
+}

@@ -7,7 +7,7 @@ import { strings } from './i18n.js'
 const langs = ['fr', 'en', 'ar']
 
 test('the date is the one in Morocco', () => {
-  assert.equal(moroccoToday(new Date('2026-12-31T23:30:00Z')), '2027-01-01')
+  assert.equal(moroccoToday(new Date('2026-07-31T23:30:00Z')), '2026-08-01') // Morocco was on GMT+1 that summer
 })
 
 test('the strip starts this month and crosses into next year', () => {

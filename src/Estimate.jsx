@@ -9,7 +9,7 @@ export default function Estimate({ lang, t }) {
   const message = t.sendText.replace('{s}', config.name).replace('{l}', summary).replace('{t}', total)
 
   return (
-    <section className="estimate" aria-labelledby="price-title">
+    <section className="estimate" id="price" tabIndex={-1} aria-labelledby="price-title">
       <div>
         <h2 id="price-title">{t.price}</h2>
         <p className="lead">{t.priceLead}</p>
